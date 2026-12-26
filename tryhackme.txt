@@ -1,0 +1,84 @@
+# Client-Server Basics
+
+## 1. Introduction
+- Early computers worked independently without communicating.
+- Networks enabled information exchange and resource sharing.
+- ARPANET, CYCLADES, NPL and NSFNET were precursors to the Internet.
+
+## 2. Client-Server Model
+- **Client:** Requests services/resources (e.g., browser).
+- **Server:** Provides requested services/resources.
+- Client always initiates the request.
+- **Request:** Client sends a request to the server.
+- **Response:** Server returns requested data or an error.
+
+## 3. Protocol
+A protocol defines how clients and servers communicate:
+- Commands understood (e.g., GET).
+- Request structure.
+- Syntax used.
+- Expected responses.
+- Error responses.
+
+## 4. Port
+- Identifies a specific service running on a system.
+- A server can run multiple services using different ports.
+- Clients must connect to the correct port.
+
+## 5. DNS (Domain Name System)
+- Converts domain names into IP addresses.
+- Works similarly to GPS by finding the destination.
+- IP address identifies a device/server on a network.
+
+## 6. HTTP
+- Hypertext Transfer Protocol.
+- HTTP(S) is a stateless client-server protocol.
+- Each request is processed independently.
+- Cookies and session IDs provide statefulness at the application level.
+
+### HTTP Methods
+1. GET – Retrieve a resource.
+2. POST – Submit data.
+3. PUT – Update/replace a resource.
+4. DELETE – Delete a resource.
+5. PATCH – Partially update a resource.
+6. HEAD – Retrieve response headers.
+7. OPTIONS – Identify supported methods.
+8. CONNECT – Establish a tunnel.
+9. TRACE – Diagnostic request.
+
+## 7. GET Method
+- Used to retrieve resources from a web server.
+- Example: `GET https://tryhackme.com/index.php`
+- Browser automatically constructs GET requests.
+- Server returns a status code and requested content.
+
+### Inspecting GET Requests
+1. Open Firefox.
+2. Visit `http://httpdemo.local:8080`.
+3. Press F12 → Developer Tools.
+4. Select Network tab.
+5. Reload the page.
+6. Select the first GET request.
+
+### GET Request Fields
+- **Scheme:** HTTP or HTTPS.
+- **Host:** Website/domain name.
+- **Filename:** Requested file/resource (e.g., `/` = index.html).
+- **Address:** Server IP address.
+- **Status:** Indicates request result (e.g., 200 OK).
+
+### HTTP Response
+Two parts:
+- **Response Header:** Contains metadata.
+- **Response Body:** Contains requested content (e.g., HTML page).
+
+## 8. Important Status Code
+- `200 OK` – Request successful.
+
+## 9. Practice Questions
+
+URL: `https://www.iamlearning.thm/contact`
+
+- Host: `www.iamlearning.thm`
+- Scheme: `https`
