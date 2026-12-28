@@ -33,6 +33,37 @@ A protocol defines how clients and servers communicate:
 ## 6. HTTP
 - Hypertext Transfer Protocol.
 - HTTP(S) is a stateless client-server protocol.
+
+
+
+# Virtualisation Basics
+
+## 1. Key Terminology
+
+- **Virtualization:** Allows one physical computer to act like multiple separate computers.
+- **Hypervisor:** Software that manages and runs virtual machines.
+- **Virtual Machine (VM):** A virtual computer with its own operating system.
+- **Container:** An isolated environment for an application that shares the host system.
+- **Container Image:** Pre-packed template used to create containers.
+- **Network Ports:** Numbered entry points used by applications to communicate over a network.
+
+## 2. Benefits of Virtualization
+
+1. Cost savings
+2. Better resource utilization
+3. Safe cybersecurity testing
+4. Faster deployment
+5. Flexibility
+6. Portability
+7. Scalability
+8. Centralized management
+
+## 3. Further Learning
+
+- Virtualization simplifies application deployment.
+- Provides secure and consistent environments.
+- Forms an important foundation for cloud computing.
+- Next topic: Cloud Computing Fundamentals.
 - Each request is processed independently.
 - Cookies and session IDs provide statefulness at the application level.
 
@@ -82,3 +113,86 @@ URL: `https://www.iamlearning.thm/contact`
 
 - Host: `www.iamlearning.thm`
 - Scheme: `https`
+
+
+# Virtualisation Components
+
+## 1. Hypervisor
+Software that creates and manages Virtual Machines (VMs).
+
+### Functions
+- Divides physical hardware into multiple virtual computers.
+- Allocates CPU, RAM and storage.
+- Provides isolation and security.
+- Manages VM lifecycle: Start, Stop, Pause, Clone and Delete.
+
+### Types of Hypervisors
+
+**Type 1 (Bare-Metal):**
+- Runs directly on physical hardware.
+- Fast and efficient.
+- Used in servers and data centres.
+
+**Type 2 (Hosted):**
+- Runs inside an existing operating system.
+- Easy to install.
+- Used for learning, testing and small setups.
+
+### Use Cases
+| Use Case | Suitable Type |
+|---|---|
+| Test malicious files | Type 2 |
+| Production server | Type 1 |
+| Database server | Type 1 |
+| Software testing | Type 2 |
+| Kali Linux lab | Type 2 |
+| Data centre | Type 1 |
+
+**Security:** Isolate malware-testing VMs from the host to prevent infection.
+
+## 2. Lab Machines (Virtual Machines)
+A VM is a virtual computer created by a hypervisor.
+
+- Has virtual CPU, RAM, storage and network.
+- Runs operating systems like Windows and Linux.
+- Isolated from other VMs.
+- If one VM crashes, others can continue working.
+
+**Examples:**
+- Oracle VirtualBox
+- VMware Workstation
+
+**Uses:**
+- Running Kali Linux without another physical computer.
+- Safely testing potentially malicious files.
+
+## 3. Containers
+Lightweight, isolated environments that run applications and their dependencies.
+
+### Features
+- Package applications with required libraries and tools.
+- Share the host OS kernel.
+- Start quickly and consume fewer resources.
+- Remain isolated from each other.
+- Support consistent deployment.
+
+**Limitation:** Containers must match the host system's kernel type.
+
+### Docker
+- Open-source containerization platform.
+- Used to build, deploy and run applications.
+
+## 4. VM vs Containers
+
+| Virtual Machines | Containers |
+|---|---|
+| Full virtual computer | Lightweight application environment |
+| Own operating system | Share host kernel |
+| More resources | Fewer resources |
+| Strong separation | Application-level isolation |
+| Slower startup | Faster startup |
+
+## 5. Important Questions
+
+1. Cybersecurity study lab → **Type 2 hypervisor**
+2. Hosting multiple small applications in one VM → **Containers**
