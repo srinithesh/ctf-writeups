@@ -254,3 +254,38 @@ Examples:
 1. Unexpected increase in application access → Scalability.
 2. Most common cloud deployment → Public Cloud.
 3. Focus on application development, not infrastructure → PaaS.
+
+# Deploying a Cloud Instance
+
+## 1. Basic Cloud Terminology
+
+- **EC2:** Virtual computer/server in the cloud with CPU and RAM.
+- **Instance Type:** Defines the computing power, CPU and RAM.
+- Bigger instances = More power + Higher cost.
+- Smaller instances = Less power + Lower cost.
+- **Region:** Geographical location where cloud resources are hosted.
+
+## 2. Deployment
+
+Three EC2 instances are created using the IaaS model.
+
+| Instance Name | Type | Status |
+|---|---|---|
+| application-interface | t3.micro | Running |
+| study-machine-1 | m5.large | Running |
+| study-machine-2 | m5.large | Running |
+
+## 3. Billing Analysis
+
+- Billing displays the cost of each instance and total cost.
+- Stopping unused instances reduces costs.
+- Study machines can be stopped when not in use.
+- Cloud resources can be managed to optimize expenses.
+
+## 4. Important Concepts
+
+- EC2 = Virtual server.
+- Instance Type = Computing capacity.
+- Region = Geographical location.
+- IaaS = Infrastructure as a Service.
+- Stop unused instances to reduce costs.
