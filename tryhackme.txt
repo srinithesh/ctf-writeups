@@ -196,3 +196,61 @@ Lightweight, isolated environments that run applications and their dependencies.
 
 1. Cybersecurity study lab → **Type 2 hypervisor**
 2. Hosting multiple small applications in one VM → **Containers**
+
+
+
+# Cloud Computing Fundamentals
+
+## 1. Cloud Computing
+- Provides computing resources over the internet.
+- Enables access to applications and data from anywhere.
+- Improves reliability, flexibility and scalability.
+
+## 2. Evolution of Servers
+- Physical Servers → Virtualization → Cloud Computing.
+
+## 3. Cloud Benefits and Characteristics
+
+1. **Scalability:** Increase or decrease resources based on demand.
+2. **On-demand Self-service:** Create or remove resources instantly.
+3. **Pay-as-you-use:** Pay only for resources consumed.
+4. **Security:** Providers protect cloud infrastructure.
+5. **High Availability:** Applications remain available during failures.
+6. **Global Access:** Access applications worldwide.
+
+## 4. Types of Cloud Deployment
+
+- **Public Cloud:** Shared provider infrastructure; affordable and scalable.
+- **Private Cloud:** Dedicated environment offering greater control and customization.
+- **Hybrid Cloud:** Combination of public and private clouds.
+
+## 5. Cloud Service Models
+
+- **IaaS (Infrastructure as a Service):** Rent virtual servers, storage and networking. User manages OS and applications.
+- **PaaS (Platform as a Service):** Provider manages infrastructure and OS; user focuses on application development.
+- **SaaS (Software as a Service):** Complete software accessed over the internet.
+
+Examples:
+- SaaS: Gmail, Zoom.
+
+## 6. Major Cloud Vendors
+
+1. AWS – Amazon Web Services.
+2. Microsoft Azure.
+3. Google Cloud Platform (GCP).
+4. Alibaba Cloud.
+5. IBM Cloud.
+6. Oracle Cloud.
+
+## 7. Real-World Applications
+
+- **Netflix:** Uses AWS for global scaling and reliable streaming.
+- **Spotify:** Handles millions of songs and users.
+- **Instagram:** Stores and delivers photos and videos globally.
+- **Online Stores:** Handle sudden traffic increases during sales.
+
+## 8. Important Questions
+
+1. Unexpected increase in application access → Scalability.
+2. Most common cloud deployment → Public Cloud.
+3. Focus on application development, not infrastructure → PaaS.
