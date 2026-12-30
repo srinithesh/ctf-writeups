@@ -289,3 +289,52 @@ Three EC2 instances are created using the IaaS model.
 - Region = Geographical location.
 - IaaS = Infrastructure as a Service.
 - Stop unused instances to reduce costs.
+
+
+
+
+# Operating Systems: Introduction
+
+## 1. Operating System (OS)
+- Core software that manages computer hardware and applications.
+- Acts as an interface between users, applications and hardware.
+- Examples: Windows, Linux and macOS.
+
+## 2. System Privilege Layers
+
+### Kernel Space
+- Privileged area of the OS.
+- Kernel runs here.
+- Has unrestricted access to hardware and system resources.
+
+### User Space
+- Runs standard applications.
+- Cannot directly access hardware.
+- Uses system calls to request services from the kernel.
+
+## 3. OS Responsibilities
+
+| Responsibility | Function |
+|---|---|
+| Process Management | Creates, schedules and terminates processes. |
+| Memory Management | Allocates and manages RAM. |
+| File System Management | Organizes files, folders and permissions. |
+| User Management | Manages accounts, authentication and permissions. |
+| Device Management | Manages hardware using drivers. |
+
+## 4. Operating System Security
+
+- **Authentication:** Verifies user identity using passwords or biometrics.
+- **Permissions:** Controls read, write and execute access.
+- **Isolation:** Keeps processes separated and protected.
+- **System Protection:** Protects critical files and settings.
+
+## 5. Important Questions
+
+1. OS space with unrestricted hardware access → Kernel Space.
+2. Manages user accounts and authentication → User Management.
+3. Ubuntu version → Check About This Computer.
+4. Allocated memory → Check Hardware section.
+
+## 6. Key Takeaway
+The OS manages hardware resources, applications, users and security to ensure efficient and safe computer operation.
