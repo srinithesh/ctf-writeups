@@ -338,3 +338,14 @@ Three EC2 instances are created using the IaaS model.
 
 ## 6. Key Takeaway
 The OS manages hardware resources, applications, users and security to ensure efficient and safe computer operation.
+
+## 7. Practical System Information
+
+Open **About This Computer** on the Ubuntu MATE desktop.
+
+Check the following:
+
+- **System tab:** Ubuntu MATE version.
+- **Hardware section:** Allocated memory (RAM).
+
+These details help identify the operating system version and hardware resources of a virtual machine.
